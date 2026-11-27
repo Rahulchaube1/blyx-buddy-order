@@ -1,0 +1,12 @@
+{
+  "buddy_order": {
+    "prefix": "buddy_order",
+    "body": "buddy_order(${1:bytes}, ${2:block})",
+    "description": "Buddy Order \u00b7 Find the least buddy allocator order that holds a request in positive equal base blocks. Order zero uses one block."
+  },
+  "Import buddy_order": {
+    "prefix": "use_buddy_order",
+    "body": "use vendor::buddy_order::buddy_order;",
+    "description": "Import the installed Buddy Order module"
+  }
+}
